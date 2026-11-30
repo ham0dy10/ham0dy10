@@ -56,14 +56,56 @@ Networking knowledge: OSI, IPv4/IPv6, subnetting, DHCP, DNS, VLAN, routing and s
 
 ## 04 / Featured Projects
 
-| Project | Description | Explore |
-| :--- | :--- | :--- |
-| **Skyora** | Interactive weather dashboard with a 3D globe and dynamic weather themes. | [Code](https://github.com/ham0dy10/skyora-weather) · [Demo](https://ham0dy10.github.io/skyora-weather/) |
-| **ProBook** | Clinic appointment and booking management system. | [Portfolio](https://mr.is-a.dev/) |
-| **UniQuestion** | CS50 final project for managing academic exams and practicing questions. | [Code](https://github.com/ham0dy10/uniquestion) |
-| **VocabFlow** | Interactive vocabulary learning and practice application. | [Portfolio](https://mr.is-a.dev/) |
-| **Personal Portfolio** | Bilingual website showcasing projects, skills, and credentials. | [Code](https://github.com/ham0dy10/MR) · [Website](https://mr.is-a.dev/) |
-| **Bun Al Arab** | Digital café menu with WhatsApp ordering. | [Code](https://github.com/ham0dy10/Cafe-Bun-AlArab) · [Demo](https://ham0dy10.github.io/Cafe-Bun-AlArab/) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Skyora</h3>
+<a href="https://github.com/ham0dy10/skyora-weather"><img src="https://raw.githubusercontent.com/ham0dy10/MR/main/assets/skyora-840.webp" width="400" height="220" alt="Skyora project preview" /></a><br/>
+<p>Interactive 3D weather dashboard.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<a href="https://github.com/ham0dy10/skyora-weather">Source code</a> · <a href="https://ham0dy10.github.io/skyora-weather/">Live website</a>
+</td>
+<td width="50%" valign="top">
+<h3>ProBook</h3>
+<a href="https://github.com/ham0dy10/ProBook-Clinic-Management"><img src="https://raw.githubusercontent.com/ham0dy10/ProBook-Clinic-Management/main/docs/screenshots/dashboard.jpg" width="400" height="220" alt="ProBook project preview" /></a><br/>
+<p>Arabic clinic and appointment management.</p>
+<p><sub>Flask · SQLite</sub></p>
+<a href="https://github.com/ham0dy10/ProBook-Clinic-Management">Source code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>UniQuestion</h3>
+<a href="https://github.com/ham0dy10/uniquestion"><img src="https://raw.githubusercontent.com/ham0dy10/uniquestion/main/docs/screenshots/home.png" width="400" height="220" alt="UniQuestion project preview" /></a><br/>
+<p>Academic question bank and CS50 final project.</p>
+<p><sub>Flask · SQLite</sub></p>
+<a href="https://github.com/ham0dy10/uniquestion">Source code</a>
+</td>
+<td width="50%" valign="top">
+<h3>VocabFlow</h3>
+<a href="https://github.com/ham0dy10/vocabflow"><img src="https://raw.githubusercontent.com/ham0dy10/vocabflow/main/docs/screenshots/home.png" width="400" height="220" alt="VocabFlow project preview" /></a><br/>
+<p>Vocabulary practice and spaced repetition.</p>
+<p><sub>Flask · SQLite · JavaScript</sub></p>
+<a href="https://github.com/ham0dy10/vocabflow">Source code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Personal Portfolio</h3>
+<a href="https://github.com/ham0dy10/MR"><img src="https://raw.githubusercontent.com/ham0dy10/MR/main/assets/share-en.jpg" width="400" height="220" alt="Personal Portfolio project preview" /></a><br/>
+<p>Bilingual personal website and project showcase.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<a href="https://github.com/ham0dy10/MR">Source code</a> · <a href="https://mr.is-a.dev/">Live website</a>
+</td>
+<td width="50%" valign="top">
+<h3>Bun Al Arab</h3>
+<a href="https://github.com/ham0dy10/Cafe-Bun-AlArab"><img src="https://raw.githubusercontent.com/ham0dy10/MR/main/assets/cafe-840.webp" width="400" height="220" alt="Bun Al Arab project preview" /></a><br/>
+<p>Digital café menu and WhatsApp ordering.</p>
+<p><sub>HTML · CSS · JavaScript</sub></p>
+<a href="https://github.com/ham0dy10/Cafe-Bun-AlArab">Source code</a> · <a href="https://ham0dy10.github.io/Cafe-Bun-AlArab/">Live website</a>
+</td>
+</tr>
+</table>
 
 ## 05 / Certifications
 
@@ -98,11 +140,12 @@ Ranked 5th in the department.
 ## 08 / GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ham0dy10&amp;show_icons=true&amp;bg_color=0d192b&amp;title_color=91b9f0&amp;text_color=d5e2f5&amp;icon_color=79a8e8&amp;border_color=294568&amp;rank_icon=github" width="49%" alt="GitHub public activity statistics" />
-  <img src="https://streak-stats.demolab.com?user=ham0dy10&amp;background=0D192B&amp;border=294568&amp;stroke=294568&amp;ring=79A8E8&amp;fire=91B9F0&amp;currStreakNum=D5E2F5&amp;sideNums=D5E2F5&amp;currStreakLabel=91B9F0&amp;sideLabels=91B9F0&amp;dates=A4B8D3" width="49%" alt="GitHub contribution streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ham0dy10&amp;layout=compact&amp;bg_color=0d192b&amp;title_color=91b9f0&amp;text_color=d5e2f5&amp;border_color=294568" width="48%" alt="Languages by public repository code size" />
-  <br/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ham0dy10&amp;show_icons=true&amp;bg_color=0d192b&amp;title_color=91b9f0&amp;text_color=d5e2f5&amp;icon_color=79a8e8&amp;border_color=294568&amp;rank_icon=github&amp;card_width=495" width="495" alt="GitHub public activity statistics" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=ham0dy10&amp;background=0D192B&amp;border=294568&amp;stroke=294568&amp;ring=79A8E8&amp;fire=91B9F0&amp;currStreakNum=D5E2F5&amp;sideNums=D5E2F5&amp;currStreakLabel=91B9F0&amp;sideLabels=91B9F0&amp;dates=A4B8D3&amp;card_width=495&amp;card_height=195" width="495" alt="GitHub contribution streak" />
+  <br/><br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ham0dy10&amp;layout=compact&amp;bg_color=0d192b&amp;title_color=91b9f0&amp;text_color=d5e2f5&amp;border_color=294568&amp;card_width=495&amp;langs_count=8" width="495" alt="Languages by public repository code size" />
+  <br/><br/>
   <sub>Language statistics reflect repository code, not proficiency. <a href="https://github.com/ham0dy10">View my GitHub profile</a>.</sub>
 </div>
 
