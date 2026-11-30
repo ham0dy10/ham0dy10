@@ -1,97 +1,78 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Mohammed Riyadh — Computer Science, Development, Networking and AI" />
 
-# Hi there, I'm Mohammed 
+  <a href="https://mr.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-142746?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-riyadh"><img src="https://img.shields.io/badge/LinkedIn-142746?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohammadryadh8@gmail.com"><img src="https://img.shields.io/badge/Contact-142746?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-### Computer Science Graduate | Computer Networks | Web Development | AI Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Always+Learning+New+Things;Building+Practical+Projects;Future+Software+Engineer"/>
-
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="430"/>
-
+  <br/><br/>
+  <img src="assets/developer.gif" width="480" alt="Animated illustration of a developer coding in a dark navy workspace" />
 </div>
 
----
+## 01 / About Me
 
-## 👨‍💻 About Me
+I have a background in Computer Science and a passion for building practical digital solutions. My interests span web and software development, computer networks, and AI-assisted development.
 
-- Computer Science graduate with a strong interest in **Computer Networks**, **Web Development**, and **Artificial Intelligence**.
+I use AI tools extensively to explore ideas, develop projects, troubleshoot code, and improve my workflows. My goal is to turn ideas into useful, reliable products while continuously strengthening my technical knowledge.
 
-- I enjoy learning new technologies, building practical projects, and improving my technical skills every day.
+## 02 / Technical Skills
 
-- Currently seeking opportunities in **IT Support**, **Networking**, and **Web Development**.
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,html,css,js,vscode,windows"/>
-</p>
-
-### 🌐 Networking
-
-<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/TCP/IP-Fundamentals-blue?style=flat-square"/>
-</p>
-
----
-
-# 📚 Currently Learning
+| Area | Skills & technologies |
+| :--- | :--- |
+| Programming | C++, JavaScript, Python (basic) |
+| Web development | HTML5, CSS3, JavaScript |
+| Application development | Flask, SQLite, SQLAlchemy (project experience) |
+| Computer networks | TCP/IP, OSI, IPv4/IPv6, subnetting, VLAN, routing and switching, DHCP, DNS |
+| Development tools | Git, GitHub, VS Code, Cisco Packet Tracer |
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/CCNA-Learning-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
+  <img src="https://skillicons.dev/icons?i=cpp,html,css,js,py,flask,sqlite,git,github,vscode&perline=10" alt="Programming and development tools" />
 </p>
 
----
+## 03 / AI-Assisted Development
 
-## 🏅 Certifications
+- Prompt design and iterative refinement for generative AI tools.
+- AI-assisted coding, debugging, documentation, and project planning.
+- Exploring practical applications of artificial intelligence in software development.
 
-<p align="center">
+**Related learning:** AI Fluency · Claude 101 · One Million Prompters
 
-<img src="https://img.shields.io/badge/One_Million_Prompters-Dubai_Future_Foundation-0A66C2?style=flat-square"/>
+## 04 / Selected Projects
 
-<img src="https://img.shields.io/badge/Claude_101-Anthropic-black?style=flat-square"/>
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Skyora** | Interactive weather dashboard with a 3D globe and dynamic weather themes. | [Repository](https://github.com/ham0dy10/skyora-weather) · [Live demo](https://ham0dy10.github.io/skyora-weather/) |
+| **ProBook** | Clinic appointment and booking management system. | [Repository](https://github.com/ham0dy10/ProBook-Clinic-Management) |
+| **UniQuestion** | Academic exam and question management platform with student practice features. | [Repository](https://github.com/ham0dy10/uniquestion) |
+| **VocabFlow** | Vocabulary learning application with spaced repetition and practice features. | [Repository](https://github.com/ham0dy10/vocabflow) |
+| **Personal Portfolio** | Bilingual portfolio presenting my projects, skills and credentials. | [Repository](https://github.com/ham0dy10/MR) · [Website](https://mr.is-a.dev/) |
+| **Bun Al Arab** | Digital café menu and WhatsApp ordering website. | [Repository](https://github.com/ham0dy10/Cafe-Bun-AlArab) · [Live demo](https://ham0dy10.github.io/Cafe-Bun-AlArab/) |
 
-<img src="https://img.shields.io/badge/AI_Fluency-Anthropic-6F42C1?style=flat-square"/>
+## 05 / Certifications & Learning
 
-<img src="https://img.shields.io/badge/Programming_Course-IOV_Organization-success?style=flat-square"/>
+| Credential | Organization |
+| :--- | :--- |
+| CS50x — Introduction to Computer Science | Harvard University / CS50 |
+| Introduction to Cybersecurity | Cisco Networking Academy |
+| AI Fluency | Anthropic |
+| Claude 101 | Anthropic |
+| One Million Prompters | Dubai Future Foundation |
+| Programming Course | IOV Organization |
 
-</p>
+[Explore my portfolio and credentials →](https://mr.is-a.dev/)
 
----
+## 06 / Education
 
-## 🎯 Career Goal
+**B.Sc. in Computer Science**  
+University of Technology · 2021–2025  
+Ranked 5th in my department.
 
-To build practical software solutions, strengthen my expertise in networking and software development, and contribute to innovative projects while continuously growing as an IT professional.
+## 07 / Professional Focus
 
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/mohammed-riyadh">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mohammadryadh8@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+Deepening my knowledge of software development and computer networks, exploring AI-powered workflows, and building meaningful projects that solve real problems. Open to early-career opportunities in development, networking, and technology.
 
 ---
 
 <div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-*"Keep Learning • Keep Building • Keep Growing"*
-
+  <sub>Think with purpose. Build with curiosity. Grow with every project.</sub>
 </div>
